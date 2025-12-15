@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Store</h1>
+
+<section class="products">
+  <img src="S1.jpg" alt="S1" onclick="openModal()">
+  <img src="S2.jpg" alt="Producto" onclick="openModal()">
+  <img src="S3.jpg" alt="Producto" onclick="openModal()">
+</section>
+
+<!-- Modal compra -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2>Product selected</h2>
+    <p>Price: $10.00</p>
+    <button onclick="buy()">Buy?</button>
+    <button class="close" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<!-- Modal éxito -->
+<div class="modal" id="success">
+  <div class="modal-content">
+    <h2>Success buy! 🎉</h2>
+    <button onclick="closeSuccess()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

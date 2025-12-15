@@ -1,0 +1,93 @@
+/* RESET BÁSICO */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
+
+/* MOBILE FIRST */
+body {
+  font-family: system-ui, sans-serif;
+  padding: 1rem;
+  text-align: center;
+  background: #2A7B9B;
+background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(199, 87, 178, 1) 18%, rgba(237, 221, 83, 1) 100%);
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #fff;
+  font-size: 55px;
+}
+
+/* GRID DINÁMICO */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+/* CARD RESPONSIVA */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* IMÁGENES FLUIDAS */
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* TEXTO ESCALABLE */
+.card p {
+  margin-top: 0.5rem;
+  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+}
+
+/* MODALES RESPONSIVOS */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  width: min(90%, 320px);
+  padding: 1.5rem;
+  border-radius: 14px;
+}
+
+/* BOTONES FLUIDOS */
+button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.7rem;
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+}
+
+button.secondary {
+  background: #9ca3af;
+}
+
+.success {
+  color: #16a34a;
+}
